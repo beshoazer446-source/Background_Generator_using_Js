@@ -8,15 +8,7 @@ body {
     align-items: center;
     background: #f4f4f4;
     margin: 0;
-    padding: 40px 20px;
-}
-
-.preview {
-    width: 300px;
-    height: 200px;
-    border: 2px solid #0c0505;
-    border-radius: 8px;
-    margin-bottom: 20px;
+    min-height: 100vh;
 }
 .colorinputs {
     display: flex;
